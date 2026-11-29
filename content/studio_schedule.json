@@ -132,6 +132,13 @@
    "via": "api"
   },
   {
+   "id": "ig-studio-sunkcost-reel-1",
+   "date": "2026-11-28",
+   "time": "19:00",
+   "scheduled_on": "2026-11-28",
+   "via": "api"
+  },
+  {
    "id": "ig-studio-iw-1",
    "date": "2026-11-30",
    "time": "11:00",
