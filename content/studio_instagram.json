@@ -396,13 +396,13 @@
   "id": "ig-studio-cysec-3",
   "app": "cysec",
   "name": "CySec",
-  "platform": "iPhone + Apple Watch",
-  "status": "On the App Store",
+  "platform": "iPhone + Android",
+  "status": "App Store + Google Play",
   "footer": "cysec.grcsac.com",
   "headline": "2 things you run are under attack. Start there.",
   "sub": "CySec reads the day's security reports and tells you which ones touch what you run.",
   "shot": "cysec-radar.jpg",
-  "caption": "How many security reports did you read today?\n\nOn the day in this example CySec read 586 of them. It found 161 that touched something this person runs, and 2 that were urgent. That is the whole idea: the few that are yours, in plain words.\n\nIt tells you what is publicly known. It does not stop attacks or patch anything.\n\nSeven-day free trial, then one subscription covers iPhone and Apple Watch.\n\ncysec.grcsac.com (link in bio)\n\n#cybersecurity #infosec #vulnerabilities #smallbusiness #grcsac"
+  "caption": "How many security reports did you read today?\n\nOn the day in this example CySec read 586 of them. It found 161 that touched something this person runs, and 2 that were urgent. That is the whole idea: the few that are yours, in plain words.\n\nIt tells you what is publicly known. It does not stop attacks or patch anything.\n\nSeven-day free trial, on the App Store and on Google Play.\n\ncysec.grcsac.com (link in bio)\n\n#cybersecurity #infosec #vulnerabilities #smallbusiness #grcsac"
  },
  {
   "id": "ig-studio-siftlet-2",
@@ -485,8 +485,8 @@
   "id": "ig-studio-cysec-2",
   "app": "cysec",
   "name": "CySec",
-  "platform": "iPhone + Apple Watch",
-  "status": "On the App Store",
+  "platform": "iPhone + Android",
+  "status": "App Store + Google Play",
   "headline": "One honest limit.",
   "sub": "CySec tells you what is publicly known. It does not stop attacks or patch anything. You, or your IT team, act on what it shows you.",
   "footer": "cysec.grcsac.com",
@@ -786,8 +786,8 @@
   "id": "ig-studio-cysec-4",
   "app": "cysec",
   "name": "CySec",
-  "platform": "iPhone + Apple Watch",
-  "status": "On the App Store",
+  "platform": "iPhone + Android",
+  "status": "App Store + Google Play",
   "headline": "Matching happens on your phone.",
   "sub": "Turn environment sync off and your phone does all the matching. Our server then knows nothing about what you run.",
   "footer": "cysec.grcsac.com",
@@ -917,5 +917,125 @@
     "sub": "Two buttons on the watch let you correct it. That is how it learns your habits rather than an average stranger's.",
     "footer": "pavlove.grcsac.com",
     "caption": "Sometimes it buzzes when you are not eating.\n\nTurn on Training mode in the watch's Settings and mark the mistake with \"Wasn't eating\". PavLove learns from those corrections, so it is trained on how you move, not on an average. You can also lower Sensitivity. Wear the watch on the hand you eat with.\n\nOn the App Store for iPhone and Apple Watch.\n\npavlove.grcsac.com (link in bio)\n\n#applewatch #habits #mindfuleating #snacking #applewatchapp #grcsac"
+  },
+  {
+    "id": "ig-studio-cysec-5",
+    "app": "cysec",
+    "name": "CySec",
+    "platform": "Android + iPhone",
+    "status": "On Google Play",
+    "headline": "The same app on Android, word for word.",
+    "sub": "No watch app or widgets there, and a brand new report can reach an Android phone a few minutes after an iPhone.",
+    "footer": "cysec.grcsac.com",
+    "caption": "CySec is on Google Play, and it is the same app in the same words.\n\nThe Radar and its four tiers, the Feed, the item pages, Pulse, Ask CySec and the morning brief are all there. Two differences are worth knowing first. There is no Android watch app, widget or Lock Screen incident. And an Android phone can be a few minutes behind an iPhone on a brand new report.\n\nSeven-day free trial on either store. A subscription bought on one store does not carry over to the other.\n\ncysec.grcsac.com (link in bio)\n\n#cybersecurity #infosec #android #androidapps #vulnerabilities #grcsac"
+  },
+  {
+    "id": "ig-studio-earnest-5",
+    "app": "earnest",
+    "name": "Earnest",
+    "platform": "iPhone",
+    "status": "Coming soon",
+    "headline": "Your birth year. Never your birthday.",
+    "sub": "Earnest asks for the year only, for the 18+ gate and for age ranges that run both ways.",
+    "footer": "earnest.grcsac.com",
+    "caption": "How little can a dating app ask for?\n\nEarnest's privacy policy lists it line by line. Your year of birth, never the full date. From Apple, an identifier and nothing else: no name and no email. A verification selfie that is reviewed by Earnest and never shown on your profile.\n\nIn development and coming soon for iPhone. Details may change before launch.\n\nearnest.grcsac.com (link in bio)\n\n#datingapp #onlinedating #privacy #comingsoon #grcsac"
+  },
+  {
+    "id": "ig-studio-findr-5",
+    "app": "findr",
+    "name": "Findr",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "headline": "Invisible until you choose to be found.",
+    "sub": "Recommendations only is the default. Nobody can find you until you switch to Taste Friends.",
+    "footer": "findr.grcsac.com",
+    "caption": "You can use Findr without anyone knowing you are there.\n\nEvery account starts in Recommendations only. You rate, you get picks, and nobody can find you. Switch to Taste Friends and people can find you by User ID or as a suggestion, with the percentage you match and the loves you already have in common.\n\nFree on iPhone and Android.\n\nfindr.grcsac.com (link in bio)\n\n#tastematch #recommendations #privacy #movies #music #grcsac"
+  },
+  {
+    "id": "ig-studio-grcsac-5",
+    "app": "grcsac",
+    "name": "GRCSAC",
+    "platform": "www.grcsac.com",
+    "status": "Apps, games, tools",
+    "footer": "www.grcsac.com",
+    "slides": [
+      {
+        "headline": "When our apps do not know, they say so.",
+        "sub": "Three apps, one habit."
+      },
+      {
+        "headline": "Siftlet never guesses an amount.",
+        "sub": "If it cannot read one clearly, it flags it and asks you."
+      },
+      {
+        "headline": "CySec says how sure it is.",
+        "sub": "When it knows you run a product but not which version, it tells you that."
+      },
+      {
+        "headline": "In The Zone waits for enough history.",
+        "sub": "Training load stays quiet until the comparison means something."
+      }
+    ],
+    "caption": "A confident wrong answer helps nobody.\n\nSiftlet takes every ingredient amount from the recipe itself, and flags the ones it cannot read clearly. CySec tells you when it knows you run a product but not which version. In The Zone holds back its training load until there is enough history for the comparison to mean something.\n\nDifferent apps, the same habit.\n\nwww.grcsac.com (link in bio)\n\n#indiedev #smallstudio #appdesign #iphoneapps #indieapps #grcsac"
+  },
+  {
+    "id": "ig-studio-iw-5",
+    "app": "infiniteworlds",
+    "name": "Infinite Worlds",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "headline": "Every place you find becomes a tile.",
+    "sub": "The one you are standing in comes first, above a sketch map drawn from the trail you have actually walked.",
+    "footer": "infiniteworlds.grcsac.com",
+    "caption": "The story remembers where you have been.\n\nThe tavern, the forest road, the keep you should not have entered: in Infinite Worlds each place you find becomes a tile, with the one you are standing in first. Below them is a sketch map, drawn from the trail you have actually walked.\n\nOut now for iPhone and Android.\n\ninfiniteworlds.grcsac.com (link in bio)\n\n#aidungeonmaster #ttrpg #solorpg #interactivefiction #textadventure #grcsac"
+  },
+  {
+    "id": "ig-studio-inthezone-6",
+    "app": "inthezone",
+    "name": "In The Zone",
+    "platform": "iPhone + Apple Watch",
+    "status": "On the App Store",
+    "headline": "No Apple Watch. A chest strap will do.",
+    "sub": "With any Bluetooth chest strap, your iPhone runs the whole workout by itself.",
+    "footer": "inthezone.grcsac.com",
+    "caption": "Training by heart rate does not take a watch.\n\nIn The Zone works with any chest strap that uses the standard Bluetooth heart rate profile. Connect it to your iPhone and the phone runs the whole workout: live zones on screen, spoken cues even with the screen locked, and a full session saved to Apple Health.\n\n$1.99 once, no subscription.\n\ninthezone.grcsac.com (link in bio)\n\n#heartratetraining #cheststrap #zone2 #runningapp #treadmill #grcsac"
+  },
+  {
+    "id": "ig-studio-siftlet-5",
+    "app": "siftlet",
+    "name": "Siftlet",
+    "platform": "iPhone",
+    "status": "On the App Store",
+    "footer": "siftlet.grcsac.com",
+    "slides": [
+      {
+        "headline": "What Siftlet won't do.",
+        "sub": "Three straight answers."
+      },
+      {
+        "headline": "It won't get around a paywall.",
+        "sub": "If a recipe is behind a sign-in, Siftlet says so and stops. If you can see it, a screenshot works."
+      },
+      {
+        "headline": "It won't scan barcodes.",
+        "sub": "That would need an online product database, and Siftlet doesn't connect to one."
+      },
+      {
+        "headline": "It won't fill your pantry for you.",
+        "sub": "A photo of your fridge gives suggestions. Nothing is added until you say so."
+      }
+    ],
+    "caption": "Three things Siftlet will not do.\n\nIf a recipe sits behind a sign-in, it tells you and stops. It does not scan barcodes, because that would need an online product database and it does not connect to one. And a photo of your fridge only gives suggestions. Nothing goes into your pantry until you say so.\n\nOn the App Store for iPhone. Free for your first 20 recipes, then $7.99 once.\n\nsiftlet.grcsac.com (link in bio)\n\n#recipeapp #homecooking #cooking #kitchen #iphoneapp #grcsac"
+  },
+  {
+    "id": "ig-studio-zelzi-5",
+    "app": "zelzi",
+    "name": "Zelzi",
+    "platform": "iPhone",
+    "status": "In development",
+    "headline": "A walkthrough the first time you sit down.",
+    "sub": "Then a full match against the computer, Beginner or Normal, in portrait or landscape.",
+    "footer": "games.grcsac.com",
+    "caption": "You do not need to know the rules before you start.\n\nZelzi has two original games, and each table gives you a walkthrough the first time you sit down at it. After that it is a full match against the computer, on Beginner or Normal, with the phone held either way. Offline, with no account.\n\nIn development for iPhone, being tested on TestFlight. It is not yet on the App Store.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #indiegame #iphonegame #gamedev #grcsac"
   }
 ]
