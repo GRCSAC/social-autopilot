@@ -146,6 +146,13 @@
    "via": "api"
   },
   {
+   "id": "ig-studio-zelzi-1",
+   "date": "2026-11-29",
+   "time": "19:00",
+   "scheduled_on": "2026-11-29",
+   "via": "api"
+  },
+  {
    "id": "ig-studio-iw-1",
    "date": "2026-11-30",
    "time": "11:00",
