@@ -166,6 +166,13 @@
    "via": "api"
   },
   {
+   "id": "ig-studio-grcsac-2",
+   "date": "2026-12-01",
+   "time": "11:00",
+   "scheduled_on": "2026-12-01",
+   "via": "api"
+  },
+  {
    "id": "ig-studio-findr-1",
    "date": "2026-12-02",
    "time": "11:00",
