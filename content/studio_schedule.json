@@ -193,6 +193,13 @@
    "via": "api"
   },
   {
+   "id": "ig-studio-inthezone-2",
+   "date": "2026-12-03",
+   "time": "11:00",
+   "scheduled_on": "2026-12-03",
+   "via": "api"
+  },
+  {
    "id": "ig-studio-fitthis-1",
    "date": "2026-12-04",
    "time": "11:00",
