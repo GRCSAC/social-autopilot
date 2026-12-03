@@ -186,6 +186,13 @@
    "scheduled_on": "2026-11-16"
   },
   {
+   "id": "ig-studio-sunkcost-reel-2",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "scheduled_on": "2026-12-02",
+   "via": "api"
+  },
+  {
    "id": "ig-studio-fitthis-1",
    "date": "2026-12-04",
    "time": "11:00",
