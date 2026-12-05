@@ -213,6 +213,13 @@
    "scheduled_on": "2026-11-16"
   },
   {
+   "id": "ig-studio-siftlet-2",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "scheduled_on": "2026-12-04",
+   "via": "api"
+  },
+  {
    "id": "ig-studio-sunkcost-1",
    "date": "2026-12-07",
    "time": "11:00",
