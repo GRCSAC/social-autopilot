@@ -220,6 +220,13 @@
    "via": "api"
   },
   {
+   "id": "ig-studio-nextfix-2",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "scheduled_on": "2026-12-05",
+   "via": "api"
+  },
+  {
    "id": "ig-studio-sunkcost-1",
    "date": "2026-12-07",
    "time": "11:00",
