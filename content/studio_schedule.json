@@ -234,6 +234,13 @@
    "via": "api"
   },
   {
+   "id": "ig-studio-iw-2",
+   "date": "2026-12-06",
+   "time": "11:00",
+   "scheduled_on": "2026-12-06",
+   "via": "api"
+  },
+  {
    "id": "ig-studio-sunkcost-1",
    "date": "2026-12-07",
    "time": "11:00",
