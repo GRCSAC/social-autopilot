@@ -596,7 +596,7 @@
   "app": "zelzi",
   "name": "Zelzi",
   "platform": "iPhone",
-  "status": "In development",
+  "status": "On the App Store",
   "footer": "games.grcsac.com",
   "slides": [
    {
@@ -613,10 +613,10 @@
    },
    {
     "headline": "Free for All. No caps at all.",
-    "sub": "No budget and no warnings. Only what the engine cannot run is refused."
+    "sub": "No budget and no warnings. Only what the game cannot run is refused."
    }
   ],
-  "caption": "Pick the rules before you deal.\n\nZelzi lets you choose how each match is played: Sandbox, Standardized or Free for All. The contract never rewrites a card. It keeps its numbers, and the result screen always says which rules the match was played under.\n\nIn development for iPhone, being tested on TestFlight.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #indiegame #iphonegame #gamedesign #gamedev #grcsac"
+  "caption": "Pick the rules before you deal.\n\nZelzi lets you choose how each match is played: Standardized, Sandbox or Free for All. The rules you choose never rewrite a card, and the result screen always says which rules the match was played under.\n\nOn the App Store for iPhone. The Android edition is with Google for review.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #indiegame #iphonegame #gamedesign #gamedev #grcsac"
  },
  {
   "id": "ig-studio-earnest-2",
@@ -710,22 +710,22 @@
   "app": "zelzi",
   "name": "Zelzi",
   "platform": "iPhone",
-  "status": "In development",
-  "headline": "Two games. One card in both.",
-  "sub": "Went'z Siege and King'z Fall. Your personal card keeps the same art in each, with the numbers each game needs.",
+  "status": "On the App Store",
+  "headline": "Three games. One card in all of them.",
+  "sub": "Went'z Siege, King'z Fall and Zarena. A card you make keeps its picture and name in each, with the numbers each game needs.",
   "footer": "games.grcsac.com",
-  "caption": "Make a card once. Play it in two games.\n\nZelzi has two original games: Went'z Siege, won over rounds with a deck of 20 to 30 cards, and King'z Fall, played on a 3 by 5 board. Both come with 32 original starter cards, and one card of yours can carry a profile for each.\n\nIn development for iPhone, being tested on TestFlight.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #indiegame #iphonegame #gamedesign #gamedev #grcsac"
+  "caption": "Make a card once. Play it in three games.\n\nZelzi has three original games: Went'z Siege, won over the best of three rounds, King'z Fall, played on a board of three by five cells, and Zarena, a creature battle. One card of yours can carry a profile for each.\n\nOn the App Store for iPhone. The Android edition is with Google for review.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #indiegame #iphonegame #gamedesign #gamedev #grcsac"
  },
  {
   "id": "ig-studio-zelzi-4",
   "app": "zelzi",
   "name": "Zelzi",
   "platform": "iPhone",
-  "status": "In development",
+  "status": "On the App Store",
   "headline": "Your photos stay on your phone.",
-  "sub": "No account, no sign-in, no server. Zelzi makes no network connections of any kind.",
+  "sub": "No account, no sign-in, no server of ours. The phone's photo picker hands Zelzi only the pictures you choose.",
   "footer": "games.grcsac.com",
-  "caption": "A photo of your pet makes a good card. It does not need to go anywhere.\n\nZelzi copies the photos you pick into its own storage on the phone and reads only those. Your cards, decks and match history stay there too, and deleting the app deletes them. It sends no usage data or crash reports to anyone.\n\nIn development for iPhone.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #privacy #iphonegame #indiegame #grcsac"
+  "caption": "A photo of your pet makes a good card. It does not need to go anywhere.\n\nZelzi never reads your photo library. It keeps a copy of each picture you choose in its own storage on the phone. Your cards, decks and matches stay there too, and deleting the app deletes them. No analytics, no crash-reporting service, no advertising.\n\nOn the App Store for iPhone. The Android edition is with Google for review.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #privacy #iphonegame #indiegame #grcsac"
  },
  {
   "id": "ig-studio-sunkcost-3",
@@ -988,11 +988,11 @@
     "app": "zelzi",
     "name": "Zelzi",
     "platform": "iPhone",
-    "status": "In development",
+    "status": "On the App Store",
     "headline": "A walkthrough the first time you sit down.",
-    "sub": "Then a full match against the computer, Beginner or Normal, in portrait or landscape.",
+    "sub": "Then a full match against the computer, from Easy to Expert, with the phone upright or sideways.",
     "footer": "games.grcsac.com",
-    "caption": "You do not need to know the rules before you start.\n\nZelzi has two original games, and each table gives you a walkthrough the first time you sit down at it. After that it is a full match against the computer, on Beginner or Normal, with the phone held either way. Offline, with no account.\n\nIn development for iPhone, being tested on TestFlight. It is not yet on the App Store.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #indiegame #iphonegame #gamedev #grcsac"
+    "caption": "You do not need to know the rules before you start.\n\nEach of Zelzi's three tables gives you a short walkthrough the first time you sit down, and \"Show me how to play\" in the menu brings it back. The computer plays at five levels. Easy to Hard come with the free game; Expert comes with Zelzi Full.\n\nOn the App Store for iPhone. The Android edition is with Google for review.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #indiegame #iphonegame #gamedev #grcsac"
   },
   {
     "id": "ig-studio-fitthis-6",
@@ -1172,10 +1172,96 @@
     "app": "zelzi",
     "name": "Zelzi",
     "platform": "iPhone",
-    "status": "In development",
+    "status": "On the App Store",
     "headline": "Your new card plays the day you make it.",
-    "sub": "It joins a starter deck at once. Six backgrounds are included if you would rather start without a photo.",
+    "sub": "Make it in the Card Studio and it joins a deck at once, with frames, undo and redo while you work.",
     "footer": "games.grcsac.com",
-    "caption": "Pick a photo, frame it, name it, choose how it plays.\n\nIn Zelzi a new card joins a starter deck at once, so it can take part in a real match on the first day. If you would rather start without a photo, six backgrounds are included. The Deck Workshop lets you shape any deck from there.\n\nIn development for iPhone, being tested on TestFlight. It is not yet on the App Store.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #indiegame #iphonegame #gamedev #grcsac"
+    "caption": "Pick a photo, frame it, name it, choose how it plays.\n\nIn Zelzi a card made in the Card Studio joins a deck at once, so it takes part in a real match on the first day. The free game holds up to 10 cards of your own, and nothing you have made is ever taken away.\n\nOn the App Store for iPhone. The Android edition is with Google for review.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #indiegame #iphonegame #gamedev #grcsac"
+  },
+  {
+    "id": "ig-studio-siftlet-7",
+    "app": "siftlet",
+    "name": "Siftlet",
+    "platform": "iPhone",
+    "status": "On the App Store",
+    "footer": "siftlet.grcsac.com",
+    "headline": "Send a recipe. Keep your notes.",
+    "sub": "Send to a Siftlet User shares the recipe and its picture. Never your notes, your pantry or your lists.",
+    "caption": "Your friend wants the recipe, not your kitchen.\n\nOn a Siftlet recipe card, choose Send to a Siftlet User and pick AirDrop, Messages, Mail or any other app. Your friend opens it in Siftlet and saves it after checking it. For someone without Siftlet, share the recipe as text.\n\nsiftlet.grcsac.com (link in bio)\n\n#recipes #homecooking #cookingapp #recipeapp #grcsac"
+  },
+  {
+    "id": "ig-studio-siftlet-8",
+    "app": "siftlet",
+    "name": "Siftlet",
+    "platform": "iPhone",
+    "status": "On the App Store",
+    "footer": "siftlet.grcsac.com",
+    "headline": "Cooking for six instead of four.",
+    "sub": "Change the servings on the card and every amount changes with it. The original is kept.",
+    "caption": "The recipe serves four. Your table seats six.\n\nChange the number of servings on a Siftlet recipe card and every amount scales with it. The original is kept, so you can always go back to it. If you stop halfway through cooking, Siftlet remembers which step you were on.\n\nOn the App Store for iPhone.\n\nsiftlet.grcsac.com (link in bio)\n\n#recipes #homecooking #mealprep #cookingapp #grcsac"
+  },
+  {
+    "id": "ig-studio-cysec-7",
+    "app": "cysec",
+    "name": "CySec",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "cysec.grcsac.com",
+    "slides": [
+      {
+        "headline": "The Radar sorts what touches you into four tiers.",
+        "sub": "Each tier says, in plain words, why an item is there."
+      },
+      {
+        "headline": "Immediate action.",
+        "sub": "You run it, and a credible source confirms it is being attacked now."
+      },
+      {
+        "headline": "Review today.",
+        "sub": "You run it, and CySec ranks it urgent, without confirmed attacks."
+      },
+      {
+        "headline": "Changed since last view.",
+        "sub": "Something you have already seen, where the facts have moved."
+      },
+      {
+        "headline": "Watching.",
+        "sub": "Close to what you run, without claiming it is yours."
+      }
+    ],
+    "caption": "Not every security report deserves the same attention.\n\nCySec's Radar puts what matches your environment into four tiers, from Immediate action down to Watching, with a threat level above them and one sentence saying why. The Feed still shows everything, newest first.\n\nCySec tells you what is publicly known. You decide what to do about it.\n\ncysec.grcsac.com (link in bio)\n\n#cybersecurity #infosec #vulnerabilitymanagement #itsecurity #grcsac"
+  },
+  {
+    "id": "ig-studio-findr-7",
+    "app": "findr",
+    "name": "Findr",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "findr.grcsac.com",
+    "headline": "Tap a name. See everything they made.",
+    "sub": "Any actor, author, artist or director. Keep the ones you love on their own shelf.",
+    "caption": "Loved the film? Follow the director.\n\nIn Findr you can tap any actor, author, artist or director to see everything they have made, then keep the people you love on a shelf of their own. It works across movies, music, TV, books, games, anime and manga.\n\nFree on iPhone and Android.\n\nfindr.grcsac.com (link in bio)\n\n#recommendations #movies #books #music #anime #grcsac"
+  },
+  {
+    "id": "ig-studio-inthezone-8",
+    "app": "inthezone",
+    "name": "In The Zone",
+    "platform": "iPhone + Apple Watch",
+    "status": "On the App Store",
+    "footer": "inthezone.grcsac.com",
+    "headline": "Start on your phone. Record on your watch.",
+    "sub": "Press Start on your iPhone and the workout begins on your Apple Watch, even with the watch app closed.",
+    "caption": "No poking at a small screen before a run.\n\nPress Start in In The Zone on your iPhone and the workout begins on your Apple Watch. The watch runs and records it exactly as if you had started it on your wrist, so what lands in Apple Health is the watch's workout, with its calories and its rings.\n\ninthezone.grcsac.com (link in bio)\n\n#applewatch #heartratetraining #running #zone2 #grcsac"
+  },
+  {
+    "id": "ig-studio-sunkcost-6",
+    "app": "sunkcost",
+    "name": "Sunk Cost",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "sunkcost.grcsac.com",
+    "headline": "Bring your own org chart.",
+    "sub": "Rename any title, add the ones your company has, or delete the rest. One tap in Settings brings the originals back.",
+    "caption": "Every company names its jobs differently.\n\nIn Sunk Cost, tap any title to rename it, change its salary or delete it, and Add a title creates a new one. Reset titles and salaries in Settings puts the originals back.\n\nThe totals are estimates, for entertainment.\n\nsunkcost.grcsac.com (link in bio)\n\n#meetings #officehumor #worklife #couldhavebeenanemail #grcsac"
   }
 ]
