@@ -280,6 +280,13 @@
    "time": "11:00",
    "scheduled_on": "2026-11-19",
    "via": "business-suite"
+  },
+  {
+   "id": "ig-studio-grcsac-3",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "scheduled_on": "2026-12-09",
+   "via": "api"
   }
  ]
 }
