@@ -551,12 +551,12 @@
   "id": "ig-studio-iw-3",
   "app": "infiniteworlds",
   "name": "Infinite Worlds",
-  "platform": "Windows desktop",
-  "status": "In development",
-  "headline": "The desktop edition is still being forged.",
-  "sub": "Follow the build, the alpha installers and the Windows waitlist in the public repo. An NVIDIA GPU makes the narrator seconds-fast.",
-  "footer": "github.com/GRCSAC/infinite-worlds-game",
-  "caption": "The PC edition of Infinite Worlds is being built in the open.\n\nAlpha installers, release notes and the desktop waitlist live in the public repo. On a PC with an NVIDIA GPU the narrator answers in seconds.\n\ngithub.com/GRCSAC/infinite-worlds-game (link in bio)\n\n#github #indiedev #pcgaming #localllm #ttrpg #grcsac"
+  "platform": "Windows + Mac",
+  "status": "Out now",
+  "headline": "Install it once. Then play with the network off.",
+  "sub": "Infinite Worlds for Windows and Macs with Apple silicon. The narrator runs on your computer, and the stories live in a folder you own.",
+  "footer": "infiniteworlds.grcsac.com",
+  "caption": "Infinite Worlds is out for Windows and for Macs with Apple silicon.\n\nThe internet is used to download the game and a narrator. After that you can play with the network switched off for good. Thirteen narrators are offered, all free to download inside the game.\n\nFree to try: the Sample storyteller and your first 20 turns cost nothing. USD 9.99 once unlocks it on your own computers.\n\ninfiniteworlds.grcsac.com (link in bio)\n\n#pcgaming #macgaming #localllm #ttrpg #indiegame #grcsac"
  },
  {
   "id": "ig-studio-findr-3",
@@ -1263,5 +1263,103 @@
     "headline": "Bring your own org chart.",
     "sub": "Rename any title, add the ones your company has, or delete the rest. One tap in Settings brings the originals back.",
     "caption": "Every company names its jobs differently.\n\nIn Sunk Cost, tap any title to rename it, change its salary or delete it, and Add a title creates a new one. Reset titles and salaries in Settings puts the originals back.\n\nThe totals are estimates, for entertainment.\n\nsunkcost.grcsac.com (link in bio)\n\n#meetings #officehumor #worklife #couldhavebeenanemail #grcsac"
+  },
+  {
+    "id": "ig-studio-fitthis-7",
+    "app": "fitthis",
+    "name": "Fit This",
+    "platform": "iPhone + Apple Watch",
+    "status": "On the App Store",
+    "footer": "fitthis.grcsac.com",
+    "slides": [
+      {
+        "headline": "What Fit This won't pretend.",
+        "sub": "Three things it leaves out on purpose."
+      },
+      {
+        "headline": "No body-type plans.",
+        "sub": "Somatotypes are debunked as a basis for a program. It programs from your training age, your goals and your own logs."
+      },
+      {
+        "headline": "No calorie-burn magic.",
+        "sub": "Strength-calorie estimates are off by 20 to 40 percent. It shows volume load and session effort instead."
+      },
+      {
+        "headline": "No heart-rate theater.",
+        "sub": "Heart rate is a poor proxy for lifting intensity, so effort is tracked as reps in reserve."
+      }
+    ],
+    "caption": "Evidence-based coaching means admitting what the data cannot say.\n\nSo Fit This leaves some things out on purpose. It programs from your training age, your goals and your own logs, and it shows the numbers that actually track progress: volume load and session effort.\n\niPhone and Apple Watch. $9.99 once, no subscription.\n\nfitthis.grcsac.com (link in bio)\n\n#gymapp #strengthtraining #evidencebased #workoutlog #applewatch #grcsac"
+  },
+  {
+    "id": "ig-studio-pavlove-8",
+    "app": "pavlove",
+    "name": "PavLove",
+    "platform": "iPhone + Apple Watch",
+    "status": "On the App Store",
+    "footer": "pavlove.grcsac.com",
+    "headline": "It asks a few questions before it counts calories.",
+    "sub": "A short, standard screening runs before any calorie target. If PavLove is not right for you, it turns those features off.",
+    "caption": "A calorie budget is not right for everyone, so PavLove asks first.\n\nA short, standard set of screening questions runs before any calorie target is set. If PavLove is not right for you, it turns those features off and points you somewhere better. Calorie features are unavailable to anyone under 18, and PavLove is not meant for anyone with, or recovering from, an eating disorder.\n\nOn the App Store for iPhone and Apple Watch.\n\npavlove.grcsac.com (link in bio)\n\n#applewatch #habits #mindfuleating #wellbeing #grcsac"
+  },
+  {
+    "id": "ig-studio-cysec-8",
+    "app": "cysec",
+    "name": "CySec",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "cysec.grcsac.com",
+    "headline": "Ask about any item. The answer is written on your phone.",
+    "sub": "Ask CySec uses Apple Intelligence on iPhone and Gemini Nano on the Android phones that have it. Nothing leaves the device.",
+    "caption": "Not sure what a security report means for you? Ask.\n\nAsk CySec answers questions about any item in plain language, on the phone itself. For longer answers you can connect your own Claude account. That is off until you turn it on, and the app shows you exactly what it would send before anything goes.\n\nCySec tells you what is publicly known. It does not stop attacks or patch anything.\n\ncysec.grcsac.com (link in bio)\n\n#cybersecurity #infosec #ondeviceai #privacy #grcsac"
+  },
+  {
+    "id": "ig-studio-grcsac-7",
+    "app": "grcsac",
+    "name": "GRCSAC",
+    "platform": "www.grcsac.com",
+    "status": "Apps, games, tools",
+    "footer": "www.grcsac.com",
+    "slides": [
+      {
+        "headline": "Plain words, on purpose.",
+        "sub": "Three of our apps, and how each one explains itself."
+      },
+      {
+        "headline": "CySec explains every acronym.",
+        "sub": "And it never shows you a score without saying what the score means."
+      },
+      {
+        "headline": "NextFix gives every decision a reason.",
+        "sub": "One decision per finding, each with a plain-English reason, the set-asides included."
+      },
+      {
+        "headline": "Fit This explains every movement.",
+        "sub": "Muscle diagrams and plain-language technique notes for each exercise in its library."
+      }
+    ],
+    "caption": "You should not need a dictionary to use an app.\n\nSo ours explain themselves. CySec never uses an acronym without explaining it, and never shows a score without saying what it means. NextFix gives every finding a plain-English reason. Fit This has plain-language technique notes for every movement.\n\nwww.grcsac.com (link in bio)\n\n#plainlanguage #ux #indiedev #appdesign #grcsac"
+  },
+  {
+    "id": "ig-studio-nextfix-7",
+    "app": "nextfix",
+    "name": "NextFix",
+    "platform": "Windows, macOS, Linux",
+    "status": "Free + open source",
+    "footer": "nextfix.grcsac.com",
+    "headline": "The team features are in the free download too.",
+    "sub": "Accounts and roles, single sign-on with Entra ID, Google or Okta, exceptions with an approver and an expiry, and scheduled scans.",
+    "caption": "Running NextFix for a whole team?\n\nTeams get accounts and roles, single sign-on, exceptions that need an approver and run out on a date, scheduled scans, a nightly re-check against new exploit data, and a weekly digest by e-mail, Slack or Teams. All of it is in the same free download, under Apache 2.0.\n\nnextfix.grcsac.com (link in bio)\n\n#appsec #devsecops #opensource #sso #vulnerabilitymanagement #grcsac"
+  },
+  {
+    "id": "ig-studio-iw-7",
+    "app": "infiniteworlds",
+    "name": "Infinite Worlds",
+    "platform": "Computer + phone",
+    "status": "Out now",
+    "footer": "infiniteworlds.grcsac.com",
+    "headline": "Start a story on your computer. Finish it on your phone.",
+    "sub": "Export a world seed or a whole story from the PC game and open it on the phone, with the sheet, the people and the threads intact.",
+    "caption": "A story does not have to stay where it began.\n\nExport a world seed or a whole story from the Infinite Worlds PC game, open it in the iPhone or Android edition, and carry on. Your character sheet, the people you met and the threads you left open come with it.\n\nThe phone editions are free to download from the App Store and Google Play.\n\ninfiniteworlds.grcsac.com (link in bio)\n\n#ttrpg #solorpg #indiegame #iphonegames #androidgames #grcsac"
   }
 ]
