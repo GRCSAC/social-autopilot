@@ -301,6 +301,13 @@
    "time": "19:00",
    "scheduled_on": "2026-12-10",
    "via": "api"
+  },
+  {
+   "id": "ig-studio-nextfix-3",
+   "date": "2026-12-11",
+   "time": "11:00",
+   "scheduled_on": "2026-12-11",
+   "via": "api"
   }
  ]
 }
