@@ -308,6 +308,13 @@
    "time": "11:00",
    "scheduled_on": "2026-12-11",
    "via": "api"
+  },
+  {
+   "id": "ig-studio-pavlove-3",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "scheduled_on": "2026-12-11",
+   "via": "api"
   }
  ]
 }
