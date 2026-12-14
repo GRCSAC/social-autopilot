@@ -343,6 +343,13 @@
    "time": "19:00",
    "scheduled_on": "2026-12-13",
    "via": "api"
+  },
+  {
+   "id": "ig-studio-zelzi-2",
+   "date": "2026-12-14",
+   "time": "11:00",
+   "scheduled_on": "2026-12-14",
+   "via": "api"
   }
  ]
 }
