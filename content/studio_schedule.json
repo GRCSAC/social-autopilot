@@ -371,6 +371,13 @@
    "time": "19:00",
    "scheduled_on": "2026-12-15",
    "via": "api"
+  },
+  {
+   "id": "ig-studio-earnest-3",
+   "date": "2026-12-16",
+   "time": "11:00",
+   "scheduled_on": "2026-12-16",
+   "via": "api"
   }
  ]
 }
