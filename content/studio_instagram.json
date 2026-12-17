@@ -1477,5 +1477,87 @@
       }
     ],
     "caption": "Where do your heart rate zones come from?\n\nIn The Zone estimates your maximum with the Tanaka formula, 208 minus 0.7 times your age. The familiar 220 minus age increasingly underestimates past 40. If you have had your maximum measured, enter it and it wins. Zones can follow percent of maximum or, with your resting rate, the Karvonen method. Zones are estimates, and it says so.\n\ninthezone.grcsac.com (link in bio)\n\n#heartratezones #zone2 #running #endurance #applewatch #grcsac"
+  },
+  {
+    "id": "ig-studio-nextfix-8",
+    "app": "nextfix",
+    "name": "NextFix",
+    "platform": "Windows, macOS, Linux",
+    "status": "Free + open source",
+    "footer": "nextfix.grcsac.com",
+    "headline": "Has anyone called that route this month?",
+    "sub": "NextFix can read your own access logs to see whether a vulnerable route was actually called in the last 30 days.",
+    "caption": "Reachable is one question. Exposed is the next.\n\nFor each route that leads to a flawed function, NextFix checks whether it needs a login, whether the app is published on a network port, and whether the internet can reach it according to your infrastructure files. Give it your own access logs and it also checks whether anyone has called that route in the last 30 days.\n\nFree and open source under Apache 2.0.\n\nnextfix.grcsac.com (link in bio)\n\n#appsec #devsecops #vulnerabilitymanagement #opensource #grcsac"
+  },
+  {
+    "id": "ig-studio-nextfix-9",
+    "app": "nextfix",
+    "name": "NextFix",
+    "platform": "Windows, macOS, Linux",
+    "status": "Free + open source",
+    "footer": "nextfix.grcsac.com",
+    "headline": "It fits the pipeline you already run.",
+    "sub": "A build gate, SARIF for GitHub code scanning, a ready-made Actions workflow, and a GitHub issue or Jira ticket in one click.",
+    "caption": "An engineer should not have to copy findings into a ticket by hand.\n\nNextFix gives each finding its reason in plain English, the call path from the route to the vulnerable function and the upgrade command, and turns it into a GitHub issue or Jira ticket in one click. For pipelines there is a build gate, SARIF output for GitHub code scanning and a ready-made Actions workflow.\n\nnextfix.grcsac.com (link in bio)\n\n#devsecops #githubactions #appsec #cicd #opensource #grcsac"
+  },
+  {
+    "id": "ig-studio-zelzi-7",
+    "app": "zelzi",
+    "name": "Zelzi",
+    "platform": "iPhone",
+    "status": "On the App Store",
+    "footer": "games.grcsac.com",
+    "slides": [
+      {
+        "headline": "92 painted cards to start with.",
+        "sub": "32 originals, and 60 advanced units in six factions, each with its own way to play."
+      },
+      {
+        "headline": "Emberborn and the Clockwork Guild.",
+        "sub": "Emberborn grow stronger when behind. The Clockwork Guild draws and fills rows."
+      },
+      {
+        "headline": "The Astral Order and the Tidecallers.",
+        "sub": "The Astral Order sees ahead and holds the line. Tidecallers bring the weather and the deep."
+      },
+      {
+        "headline": "Wildroot and Duskveil.",
+        "sub": "Wildroot thrive in rows of three and stay in the fight. Duskveil destroy and come back."
+      }
+    ],
+    "caption": "Your own cards come later. The starters are there from the first match.\n\nZelzi comes with 92 starter cards: 32 originals and 60 advanced units in six factions, each with its own way to play. All of them come with the free download. The starter paintings were made with an AI image tool from descriptions GRCSAC wrote for each card; the cards you make carry your own pictures.\n\nOn the App Store for iPhone. The Android edition is with Google for review.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #indiegame #iphonegame #gamedev #grcsac"
+  },
+  {
+    "id": "ig-studio-pavlove-10",
+    "app": "pavlove",
+    "name": "PavLove",
+    "platform": "iPhone + Apple Watch",
+    "status": "On the App Store",
+    "footer": "pavlove.grcsac.com",
+    "headline": "You choose how firm the tap is.",
+    "sub": "From a barely-there awareness tap to something firmer. And you can stop any time.",
+    "caption": "The nudge should feel like yours.\n\nPavLove borrows the idea behind Pavlovian conditioning and keeps it humane: no jolt and no punishment, just a tap that helps your attention catch up with your hands. You set the strength, from a barely-there awareness tap to something firmer, and you can stop any time.\n\nOn the App Store for iPhone and Apple Watch.\n\npavlove.grcsac.com (link in bio)\n\n#applewatch #haptics #habits #mindfuleating #grcsac"
+  },
+  {
+    "id": "ig-studio-sunkcost-7",
+    "app": "sunkcost",
+    "name": "Sunk Cost",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "sunkcost.grcsac.com",
+    "headline": "Some meetings are best forgotten.",
+    "sub": "End the meeting and choose: print the receipt, or throw it away. Swipe an old receipt left to delete it.",
+    "caption": "Not every meeting needs a paper trail.\n\nWhen a meeting ends, Sunk Cost gives you two choices. \"Stop and print the receipt\" makes a till receipt with a line per title, the total and a verdict. \"Throw it away\" forgets the meeting. Receipts you keep sit under a lifetime total, and a swipe left deletes one.\n\niPhone and Android. Nothing leaves your phone.\n\nsunkcost.grcsac.com (link in bio)\n\n#meetings #officehumor #worklife #corporatehumor #grcsac"
+  },
+  {
+    "id": "ig-studio-earnest-7",
+    "app": "earnest",
+    "name": "Earnest",
+    "platform": "iPhone",
+    "status": "Coming soon",
+    "footer": "earnest.grcsac.com",
+    "headline": "A few introductions a day. Chosen well.",
+    "sub": "A small set of thoughtful introductions, not an endless well to swipe through at two in the morning.",
+    "caption": "Earnest is being built against the late-night swipe.\n\nEach day brings a small set of thoughtful introductions instead of an endless feed. There are no boosts, no super-likes and no priority queue, so attention cannot be bought, by anyone, for any price.\n\nIn development and coming soon for iPhone. Details may change before launch.\n\nearnest.grcsac.com (link in bio)\n\n#datingapp #onlinedating #slowdating #comingsoon #grcsac"
   }
 ]
