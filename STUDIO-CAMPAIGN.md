@@ -6,6 +6,11 @@ been live since 2026-11-16: the first posts were scheduled in Meta Business
 Suite, and since 2026-11-20 the repo posts through Meta's API twice a day
 ([STUDIO-SCHEDULING.md](STUDIO-SCHEDULING.md)).
 
+> **Since 2026-12-17:** Earnest and CineDrive are no longer GRCSAC products, and
+> the account promotes only what is out today (no coming soon, in development or
+> in review). The plan below is kept as written in November; where it names those
+> two apps or a "Coming soon" status, [STUDIO-CONTENT.md](STUDIO-CONTENT.md) wins.
+
 ## What it is for
 
 One account that shows everything GRCSAC makes, in one voice: the apps on

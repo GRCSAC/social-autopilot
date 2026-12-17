@@ -17,9 +17,18 @@ fails any of the three is not added. Fewer posts is better than a padded one.
   text. Sources, in order: the app's own site (home, privacy, support, terms),
   the tile on www.grcsac.com, games.grcsac.com, and for NextFix its public
   repository's README and docs.
-- The status line on the card ("On the App Store", "On Google Play", "In
-  development", "Coming soon") and the platform line come from the app's tile
-  and site that day. If they changed, fix the app's waiting items in the same
+- **Only what someone can get today** (Paul, 2026-12-17). A post is about a
+  product that is out, on a platform where it is out. Nothing coming soon, in
+  development, in store review, on TestFlight or behind a waitlist, and no
+  line about an edition that is not out yet ("Android is next", "with Google
+  for review"). If a tile or site says "Coming soon" or "In development", that
+  product gets no posts. Earnest and CineDrive are no longer GRCSAC products:
+  never write about them or name them. Their icons stay in `assets/apps/` only
+  because posted items are history. `lint` refuses any of this in a waiting
+  item.
+- The status line on the card ("On the App Store", "On Google Play", "App
+  Store + Google Play") and the platform line come from the app's tile and
+  site that day. If they changed, fix the app's waiting items in the same
   commit.
 - Do not write anything that will stop being true before it posts. An item can
   wait four weeks. So: no price for an app whose site announces a price
@@ -33,16 +42,12 @@ fails any of the three is not added. Fewer posts is better than a padded one.
 - Per-app limits that the sites already respect, and so must the posts:
   - **Siftlet:** say only the platforms its site lists as available. Nothing
     about nutrition, allergens or food safety.
-  - **CineDrive:** in development. Video on the car screen depends on car
-    makers turning on a CarPlay feature; say that plainly whenever the car
-    screen is mentioned, exactly as the site does.
   - **PavLove, In The Zone, Fit This:** they help someone notice or track.
     They do not treat, cure, diagnose or guarantee a change.
   - **CySec, NextFix:** they help decide what to look at first. They do not
     make anything secure. For NextFix describe what it does, never how it was
     built.
   - **Zelzi:** never name or allude to another card game.
-  - **Earnest:** coming soon; say only what its page says.
   - **Infinite Worlds:** all-ages wording only.
 - Not on this account: the books and the coaching practice, politics, news,
   giveaways, discounts, countdowns, memes about other companies.

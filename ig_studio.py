@@ -60,6 +60,7 @@ in the Meta app dashboard and update the IG_STUDIO_TOKEN secret; delete the .enc
 file to force the bootstrap path.
 """
 import json
+import re
 import os
 import sys
 import time
@@ -79,6 +80,15 @@ LEDGER = ROOT / "content" / "studio_schedule.json"
 QUEUE = ROOT / "preview" / "queue"
 SLOTS = (11, 19)                # hours in America/New_York: two posts a day, every day
 FAILED = "studio_failed"        # state.json: how often Meta refused each waiting item
+# Products GRCSAC no longer makes (Paul, 2026-12-17). Their posted items stay in
+# the library as history; nothing waiting may be about them or name them.
+RETIRED = {"earnest", "cinedrive"}
+# A waiting item may promote only what someone can get today: no coming soon,
+# in development, waitlist or store-review talk, and no retired product names.
+UNRELEASED = re.compile(
+    r"coming soon|in development|with (google|apple) for review|in review|waitlist|"
+    r"testflight|\bbeta\b|pre-?order|not (yet )?(out|available|on (the app store|google play))|"
+    r"\b(earnest|cinedrive|otog)\b", re.I)
 PARK_AFTER = 3                  # refusals before an item is set aside so the queue moves on
 WAIT_MAX = 45 * 60              # a run that starts this close before a slot sleeps until it
 RELAY_TIMERS = (900, 480, 240, 120, 60, 30)   # minutes; GitHub environments studio-wait-<N>
@@ -977,6 +987,12 @@ def lint():
         if not 3 <= len(tags) <= 6:
             no(f"{len(tags)} hashtags (use 3 to 6)")
         text = json.dumps(it, ensure_ascii=False)
+        if pid not in posted:
+            if it.get("app") in RETIRED:
+                no(f"{it['app']} is no longer a GRCSAC product; only items already posted may name it")
+            m = UNRELEASED.search(text)
+            if m:
+                no(f"waiting items promote only what is available today, found: {m.group(0)!r}")
         if "\u2014" in text or "\u2013" in text:
             no("contains a long dash; the house style uses commas, colons or full stops")
         first = cap.strip().split("\n")[0].strip().lower()

@@ -2,8 +2,8 @@
 
   python tools/page_text.py https://siftlet.grcsac.com/ [more urls]
 
-Only for GRCSAC's own pages (grcsac.com and its subdomains). Scripts, styles
-and tags are stripped; what is left is the text a visitor reads.
+Only for GRCSAC's own pages (grcsac.com and its subdomains). Scripts, styles,
+HTML comments and tags are stripped; what is left is the text a visitor reads.
 """
 import html
 import re
@@ -19,6 +19,7 @@ def text_of(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (studio content check)"})
     with urllib.request.urlopen(req, timeout=30) as r:
         raw = r.read().decode("utf-8", "replace")
+    raw = re.sub(r"(?s)<!--.*?-->", " ", raw)  # hidden tiles are not on the page
     raw = re.sub(r"(?is)<(script|style|svg|noscript)[^>]*>.*?</\1>", " ", raw)
     raw = re.sub(r"(?i)<(br|/p|/h[1-6]|/li|/div|/section|/tr)[^>]*>", "\n", raw)
     out = html.unescape(re.sub(r"<[^>]+>", " ", raw))
