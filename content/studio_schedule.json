@@ -385,6 +385,13 @@
    "time": "19:00",
    "scheduled_on": "2026-12-16",
    "via": "api"
+  },
+  {
+   "id": "ig-studio-sunkcost-3",
+   "date": "2026-12-17",
+   "time": "11:00",
+   "scheduled_on": "2026-12-17",
+   "via": "api"
   }
  ]
 }
