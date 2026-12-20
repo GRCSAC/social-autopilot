@@ -427,6 +427,13 @@
    "time": "19:00",
    "scheduled_on": "2026-12-19",
    "via": "api"
+  },
+  {
+   "id": "ig-studio-fitthis-5",
+   "date": "2026-12-20",
+   "time": "11:00",
+   "scheduled_on": "2026-12-20",
+   "via": "api"
   }
  ]
 }
