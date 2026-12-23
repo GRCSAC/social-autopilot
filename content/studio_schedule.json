@@ -462,6 +462,13 @@
    "time": "11:00",
    "scheduled_on": "2026-12-22",
    "via": "api"
+  },
+  {
+   "id": "ig-studio-findr-5",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "scheduled_on": "2026-12-22",
+   "via": "api"
   }
  ]
 }
