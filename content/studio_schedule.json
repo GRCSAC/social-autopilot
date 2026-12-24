@@ -483,6 +483,13 @@
    "time": "19:00",
    "scheduled_on": "2026-12-23",
    "via": "api"
+  },
+  {
+   "id": "ig-studio-inthezone-6",
+   "date": "2026-12-24",
+   "time": "11:00",
+   "scheduled_on": "2026-12-24",
+   "via": "api"
   }
  ]
 }
