@@ -1695,5 +1695,99 @@
     "headline": "Lift. Then watch your rings move.",
     "sub": "With your permission, finished workouts and their effort ratings go to Apple Health and count toward your Activity rings.",
     "caption": "A lifting session should count toward your day.\n\nWith your permission, Fit This writes each completed workout and its effort rating to Apple Health, so it counts toward your Activity rings and Training Load. Connect it under Settings, Apple Health. You can take the permission back at any time.\n\nHealth data is never sent to a server of ours, and never used for advertising.\n\nfitthis.grcsac.com (link in bio)\n\n#applehealth #activityrings #strengthtraining #applewatch #gymapp #grcsac"
+  },
+  {
+    "id": "ig-studio-iw-10",
+    "app": "infiniteworlds",
+    "name": "Infinite Worlds",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "infiniteworlds.grcsac.com",
+    "headline": "Every character has a face.",
+    "sub": "On the phone, each character speaks under a portrait from a built-in set of 107. Someone the story has not named yet stays under a hood.",
+    "caption": "On the phone, the people in your story are not only names.\n\nEach character in Infinite Worlds is shown with a portrait above what they say, chosen to fit what the story has already said about them. The built-in set of 107 was made with AI image tools and picked by hand. Tap any face to see it whole, or to choose another. You can add pictures of your own, which stay on the phone, and one switch in Settings turns the pictures off.\n\ninfiniteworlds.grcsac.com (link in bio)\n\n#ttrpg #solorpg #interactivefiction #indiegame #grcsac"
+  },
+  {
+    "id": "ig-studio-pavlove-11",
+    "app": "pavlove",
+    "name": "PavLove",
+    "platform": "iPhone + Apple Watch",
+    "status": "On the App Store",
+    "footer": "pavlove.grcsac.com",
+    "slides": [
+      {
+        "headline": "Quiet until you are near the line.",
+        "sub": "PavLove works from what you have eaten and burned today, and says nothing while there is room."
+      },
+      {
+        "headline": "Under 90%: silent.",
+        "sub": "No taps, no nagging. PavLove does nothing at all while you have room to spare."
+      },
+      {
+        "headline": "The last 10%: armed.",
+        "sub": "Your watch quietly begins watching, so the cue arrives before the line, not after."
+      },
+      {
+        "headline": "Past the line: a tap per reach.",
+        "sub": "Not to scold. To make an invisible moment visible while you can still choose."
+      }
+    ],
+    "caption": "A fixed number in the morning tells you how you did at midnight.\n\nPavLove recalculates your room as the day goes, from what you have actually eaten and actually burned. Under 90% of it the watch is silent. In the last 10% it starts watching. Past the line you feel a tap for each reach, so you notice the moment while you can still choose.\n\nPavLove is a habit-awareness tool, not a medical device.\n\npavlove.grcsac.com (link in bio)\n\n#applewatch #habits #mindfuleating #awareness #grcsac"
+  },
+  {
+    "id": "ig-studio-cysec-10",
+    "app": "cysec",
+    "name": "CySec",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "cysec.grcsac.com",
+    "headline": "Pulse looks past your own list.",
+    "sub": "What is being attacked this week, what just got a fix, and what people in the field are talking about, whether or not it touches you.",
+    "caption": "Most of CySec is about what you run. One screen is about everyone else.\n\nPulse shows the world beyond your environment: what is being attacked this week, what just got a fix, and what people in the field are talking about, whether or not it touches you. Every number on it is explained, the same as everywhere else in the app.\n\nCySec tells you what is publicly known. It does not stop attacks or patch anything.\n\ncysec.grcsac.com (link in bio)\n\n#cybersecurity #infosec #threatintel #itsecurity #grcsac"
+  },
+  {
+    "id": "ig-studio-findr-10",
+    "app": "findr",
+    "name": "Findr",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "findr.grcsac.com",
+    "headline": "Start over whenever you like.",
+    "sub": "Reset my selections, in Settings, permanently deletes every rating you have made.",
+    "caption": "Taste changes. Your ratings do not have to follow you forever.\n\nIn Findr, Settings has Reset my selections, which permanently deletes all of your ratings. To remove your whole account and profile as well, email contact@grcsac.com and every associated record goes with it.\n\nFindr shows no ads and never sells your data.\n\nfindr.grcsac.com (link in bio)\n\n#recommendations #movies #books #privacy #grcsac"
+  },
+  {
+    "id": "ig-studio-nextfix-10",
+    "app": "nextfix",
+    "name": "NextFix",
+    "platform": "Windows, macOS, Linux",
+    "status": "Free + open source",
+    "footer": "nextfix.grcsac.com",
+    "headline": "Is anyone attacking it right now?",
+    "sub": "NextFix checks each vulnerability against CISA's list of ones exploited in the wild, and the EPSS estimate for the next 30 days.",
+    "caption": "Exploited is the third of the three questions NextFix asks about a vulnerability.\n\nThe first two are about your application: can a request reach the flawed code, and is that route open to the world. The third is about everyone else. Is the vulnerability on CISA's list of ones being exploited in the wild, and how likely does EPSS say it is to be exploited in the next 30 days.\n\nNextFix helps you decide what to fix first. It does not make anything secure.\n\nnextfix.grcsac.com (link in bio)\n\n#appsec #devsecops #vulnerabilitymanagement #opensource #grcsac"
+  },
+  {
+    "id": "ig-studio-grcsac-10",
+    "app": "grcsac",
+    "name": "GRCSAC",
+    "platform": "www.grcsac.com",
+    "status": "Apps, games, tools",
+    "footer": "www.grcsac.com",
+    "slides": [
+      {
+        "headline": "The websites keep the same rules.",
+        "sub": "An app without trackers should not have a website full of them."
+      },
+      {
+        "headline": "CySec's site sets no cookies.",
+        "sub": "It loads no external fonts, no external scripts and no third-party resources, so there is nothing to consent to."
+      },
+      {
+        "headline": "Findr's site has no trackers.",
+        "sub": "No third-party analytics or trackers, in the app or on the website."
+      }
+    ],
+    "caption": "No cookie banner, because there is nothing to consent to.\n\nCySec's privacy policy says its website sets no cookies and loads no external fonts, no external scripts and no third-party resources of any kind. Findr's says there are no third-party analytics or trackers in the app or on its website.\n\nThe page that tells you about an app should treat you the way the app does.\n\nwww.grcsac.com (link in bio)\n\n#privacy #indiedev #smallstudio #notrackers #grcsac"
   }
 ]
