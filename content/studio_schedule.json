@@ -504,6 +504,13 @@
    "time": "19:02",
    "scheduled_on": "2026-12-24",
    "via": "api"
+  },
+  {
+   "id": "ig-studio-zelzi-5",
+   "date": "2026-12-25",
+   "time": "11:00",
+   "scheduled_on": "2026-12-25",
+   "via": "api"
   }
  ]
 }
