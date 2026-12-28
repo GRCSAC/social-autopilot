@@ -1789,5 +1789,129 @@
       }
     ],
     "caption": "No cookie banner, because there is nothing to consent to.\n\nCySec's privacy policy says its website sets no cookies and loads no external fonts, no external scripts and no third-party resources of any kind. Findr's says there are no third-party analytics or trackers in the app or on its website.\n\nThe page that tells you about an app should treat you the way the app does.\n\nwww.grcsac.com (link in bio)\n\n#privacy #indiedev #smallstudio #notrackers #grcsac"
+  },
+  {
+    "id": "ig-studio-cysec-11",
+    "app": "cysec",
+    "name": "CySec",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "cysec.grcsac.com",
+    "headline": "Every item says how sure it is.",
+    "sub": "If CySec knows you run a product but not which version, it tells you that rather than guessing.",
+    "caption": "A security alert is only as useful as the certainty behind it.\n\nEvery item in CySec says how sure the app is that it applies to you. When it knows you run a product but not which version, it says so instead of guessing. Public sources are sometimes wrong and sometimes late, and where CySec knows that, it says that too.\n\nCySec tells you what is publicly known. It does not make anything secure.\n\ncysec.grcsac.com (link in bio)\n\n#cybersecurity #infosec #vulnerabilities #plainlanguage #grcsac"
+  },
+  {
+    "id": "ig-studio-cysec-12",
+    "app": "cysec",
+    "name": "CySec",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "cysec.grcsac.com",
+    "headline": "One row per thing you run. Worst first.",
+    "sub": "Your estate shows, for each product, what is open, what is under attack and what has a fix.",
+    "caption": "Some days the question is where you stand, not what happened.\n\nThe estate screen in CySec lists everything you told it you run, one row each, with the worst at the top. Each row shows what is open, what is under attack and what already has a fix, so you can see which product to deal with first.\n\nCySec helps you decide what to look at. You or your IT team still do the fixing.\n\ncysec.grcsac.com (link in bio)\n\n#cybersecurity #infosec #patching #itadmin #grcsac"
+  },
+  {
+    "id": "ig-studio-inthezone-11",
+    "app": "inthezone",
+    "name": "In The Zone",
+    "platform": "iPhone + Apple Watch",
+    "status": "On the App Store",
+    "footer": "inthezone.grcsac.com",
+    "slides": [
+      {
+        "headline": "Know whether you're doing too much.",
+        "sub": "Total time can't tell you. Training load can."
+      },
+      {
+        "headline": "Twenty hard minutes cost more.",
+        "sub": "Load weighs time by intensity: twenty minutes at threshold costs five times twenty easy ones."
+      },
+      {
+        "headline": "This week against your recent average.",
+        "sub": "It stays quiet until there is enough history for the comparison to mean something."
+      },
+      {
+        "headline": "Last night, against your own four weeks.",
+        "sub": "A recovery card reads the overnight heart-rate variability your watch records. A signal, not a diagnosis."
+      }
+    ],
+    "caption": "An hour of easy running and an hour of intervals make very different weeks.\n\nIn The Zone weighs your time by intensity and compares this week with your recent average. If you opt in, a recovery card places last night's heart-rate variability against your own last four weeks. When load climbs while recovery sits below usual, it says so in one sentence.\n\nIt is a training aid, not a medical device.\n\ninthezone.grcsac.com (link in bio)\n\n#heartratetraining #zone2 #applewatch #endurance #grcsac"
+  },
+  {
+    "id": "ig-studio-inthezone-12",
+    "app": "inthezone",
+    "name": "In The Zone",
+    "platform": "iPhone + Apple Watch",
+    "status": "On the App Store",
+    "footer": "inthezone.grcsac.com",
+    "headline": "Yoga counts. So does the HIIT class.",
+    "sub": "Track your heart rate through yoga, Pilates, a strength session or a class, where pace and distance mean nothing.",
+    "caption": "Some workouts have no pace and no distance.\n\nIn The Zone tracks your heart rate through yoga, Pilates, a strength session or a HIIT class, so effort you cannot measure in kilometres still shows up in your zones and your history.\n\nNo account and nothing in the cloud. Your data stays on your devices and in Apple Health.\n\ninthezone.grcsac.com (link in bio)\n\n#heartratezones #yoga #pilates #applewatch #grcsac"
+  },
+  {
+    "id": "ig-studio-siftlet-11",
+    "app": "siftlet",
+    "name": "Siftlet",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "siftlet.grcsac.com",
+    "headline": "It never guesses an amount.",
+    "sub": "If Siftlet can't read a quantity clearly, it flags it and asks you. Nothing is saved until you tap Save.",
+    "caption": "A recipe with the wrong amount of salt is worse than no recipe.\n\nEvery amount on a Siftlet card comes from the recipe itself. When it cannot read one clearly, it flags it and asks you. You check each import on a review screen, and the original author and a link back always stay on the card.\n\nsiftlet.grcsac.com (link in bio)\n\n#recipes #cooking #homecooking #recipeapp #grcsac"
+  },
+  {
+    "id": "ig-studio-siftlet-12",
+    "app": "siftlet",
+    "name": "Siftlet",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "siftlet.grcsac.com",
+    "slides": [
+      {
+        "headline": "Found anywhere. Same card.",
+        "sub": "Wherever a recipe came from, it ends up as title, ingredients, numbered steps, servings and times."
+      },
+      {
+        "headline": "A cooking video.",
+        "sub": "Siftlet reads the words on screen and listens to what the cook says."
+      },
+      {
+        "headline": "A cookbook page.",
+        "sub": "Take a photo or scan it. Two-column pages are read in the right order."
+      },
+      {
+        "headline": "A stack of screenshots.",
+        "sub": "Several screenshots of one long recipe become one card."
+      },
+      {
+        "headline": "A post with the recipe in the caption.",
+        "sub": "From Instagram or TikTok, with the author credited."
+      }
+    ],
+    "caption": "Recipes turn up everywhere, and rarely in a form you can cook from.\n\nSiftlet takes a link, a photo, a scan, a pile of screenshots, a cooking video or a social post and turns each one into the same tidy card. Photos, videos and anything you say to it are read on the phone itself.\n\nsiftlet.grcsac.com (link in bio)\n\n#recipes #cookbook #cooking #recipeapp #grcsac"
+  },
+  {
+    "id": "ig-studio-sunkcost-10",
+    "app": "sunkcost",
+    "name": "Sunk Cost",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "sunkcost.grcsac.com",
+    "headline": "The meter never phones home.",
+    "sub": "Sunk Cost makes no network connections at all. Your titles, salaries and receipts stay on the phone.",
+    "caption": "Salaries are sensitive, even made-up ones.\n\nSunk Cost has no account to make and no server behind it. The app makes no network connections at all, and it carries no analytics, no advertising and no third-party code. Deleting the app deletes your titles, salaries and receipts with it.\n\nSame answer on iPhone and on Android.\n\nsunkcost.grcsac.com (link in bio)\n\n#meetings #privacy #worklife #officehumor #grcsac"
+  },
+  {
+    "id": "ig-studio-zelzi-10",
+    "app": "zelzi",
+    "name": "Zelzi",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "games.grcsac.com",
+    "headline": "Photograph a real card. You decide what it does.",
+    "sub": "Scan Card reads the words on the phone. Nothing read from a card is ever run as a rule.",
+    "caption": "Some cards start on paper.\n\nScan Card photographs a real card, reads its words on the phone and helps you adapt it for one of Zelzi's three games. Nothing read from a card is ever run as a rule: you choose what it does.\n\nScan Card is part of Zelzi Full, bought once. The free download is the whole game.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #mobilegame #indiegame #makeyourown #grcsac"
   }
 ]
