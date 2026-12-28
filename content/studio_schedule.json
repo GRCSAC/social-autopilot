@@ -539,6 +539,13 @@
    "time": "11:00",
    "scheduled_on": "2026-12-27",
    "via": "api"
+  },
+  {
+   "id": "ig-studio-cysec-6",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "scheduled_on": "2026-12-27",
+   "via": "api"
   }
  ]
 }
