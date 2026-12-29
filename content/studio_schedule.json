@@ -553,6 +553,13 @@
    "time": "11:00",
    "scheduled_on": "2026-12-28",
    "via": "api"
+  },
+  {
+   "id": "ig-studio-iw-6",
+   "date": "2026-12-28",
+   "time": "19:00",
+   "scheduled_on": "2026-12-28",
+   "via": "api"
   }
  ]
 }
