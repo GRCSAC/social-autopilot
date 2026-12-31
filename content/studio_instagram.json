@@ -1913,5 +1913,87 @@
     "headline": "Photograph a real card. You decide what it does.",
     "sub": "Scan Card reads the words on the phone. Nothing read from a card is ever run as a rule.",
     "caption": "Some cards start on paper.\n\nScan Card photographs a real card, reads its words on the phone and helps you adapt it for one of Zelzi's three games. Nothing read from a card is ever run as a rule: you choose what it does.\n\nScan Card is part of Zelzi Full, bought once. The free download is the whole game.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #mobilegame #indiegame #makeyourown #grcsac"
+  },
+  {
+    "id": "ig-studio-zelzi-11",
+    "app": "zelzi",
+    "name": "Zelzi",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "games.grcsac.com",
+    "headline": "The free download is the whole game.",
+    "sub": "All three games, every starter card, the Card Studio and up to 10 cards of your own. Zelzi Full adds more, once.",
+    "caption": "Free to play should mean you can actually play.\n\nThe free Zelzi has all three games, all 92 starter cards, the Card Studio, decks and four computer levels, with room for 10 cards of your own. Zelzi Full is one purchase of US$3.99, or your store's price, for unlimited cards, Scan Card, backup and the Expert computer. No subscription, no adverts. Go past 10 cards and every card still plays.\n\ngames.grcsac.com (link in bio)\n\n#cardgame #indiegame #mobilegame #nosubscription #grcsac"
+  },
+  {
+    "id": "ig-studio-findr-11",
+    "app": "findr",
+    "name": "Findr",
+    "platform": "iPhone + Android",
+    "status": "App Store + Google Play",
+    "footer": "findr.grcsac.com",
+    "headline": "See where it streams in your country.",
+    "sub": "Findr reads your phone's region setting to show where a title is streaming. A setting, not your location.",
+    "caption": "Your taste match loved it. Now, where do you watch it?\n\nFindr shows where a title streams in your country, with availability from JustWatch through TMDB. To know the country it uses your phone's region setting, such as US. Findr collects no location at all. You can also tell it which streaming services you have, and only you can see that list.\n\nFree on iPhone and Android.\n\nfindr.grcsac.com (link in bio)\n\n#findr #whattowatch #streaming #recommendations #grcsac"
+  },
+  {
+    "id": "ig-studio-pavlove-12",
+    "app": "pavlove",
+    "name": "PavLove",
+    "platform": "iPhone + Apple Watch",
+    "status": "On the App Store",
+    "footer": "pavlove.grcsac.com",
+    "headline": "End the day inside your budget. Get confetti.",
+    "sub": "A good day gets marked, instead of passing in silence.",
+    "caption": "Most apps only speak up when something went wrong.\n\nPavLove keeps a calorie budget that moves with what you have eaten and burned. Finish the day inside it and the app shows confetti. The idea comes from the same place as the gentle tap: noticing a moment, and being credited for a good one, rather than being punished for a bad one.\n\nPavLove is a habit-awareness tool, not a medical device.\n\npavlove.grcsac.com (link in bio)\n\n#pavlove #applewatch #habits #mindfuleating #grcsac"
+  },
+  {
+    "id": "ig-studio-iw-11",
+    "app": "infiniteworlds",
+    "name": "Infinite Worlds",
+    "platform": "Computer + phone",
+    "status": "Out now",
+    "footer": "infiniteworlds.grcsac.com",
+    "slides": [
+      {
+        "headline": "Five kinds of story.",
+        "sub": "Classic fantasy with a d20, science fiction, horror, a mystery, or a Custom World you set in a sentence."
+      },
+      {
+        "headline": "Science fiction, with credits and rank.",
+        "sub": "Or start from one of nine ready-made worlds on the shelf."
+      },
+      {
+        "headline": "Horror, where your nerve can break.",
+        "sub": "Frights take Nerve. Rest, light and company give it back. At 0 the tale ends."
+      },
+      {
+        "headline": "A mystery with the culprit settled first.",
+        "sub": "Collect three clues, then name who did it. A mystery needs Claude or OpenAI as the narrator."
+      }
+    ],
+    "caption": "One game, five kinds of story.\n\nClassic fantasy rolls a d20. Science fiction runs on credits and rank. In a Horror Tale you have Nerve as well as health, and at 3 or less your hero rolls worse. A Mystery Case settles the culprit before you begin and keeps count of your clues. A Custom World takes any premise you type.\n\nOn iPhone, iPad, Android, Windows and Mac.\n\ninfiniteworlds.grcsac.com (link in bio)\n\n#infiniteworlds #solorpg #storygame #indiegame #grcsac"
+  },
+  {
+    "id": "ig-studio-nextfix-11",
+    "app": "nextfix",
+    "name": "NextFix",
+    "platform": "Windows, macOS, Linux",
+    "status": "Free + open source",
+    "footer": "nextfix.grcsac.com",
+    "headline": "The shortest path to green.",
+    "sub": "NextFix ranks upgrades by how much each one closes, and tells you how many clear everything that needs action.",
+    "caption": "A long list of findings often comes down to a few upgrades.\n\nOn the NextFix overview, the shortest path to green ranks the upgrades by what each one closes, with one sentence on top: this many upgrades clear everything that needs action. Each finding also carries its own upgrade command.\n\nNextFix helps you decide what to fix first. It does not make anything secure.\n\nnextfix.grcsac.com (link in bio)\n\n#appsec #devsecops #vulnerabilitymanagement #opensource #grcsac"
+  },
+  {
+    "id": "ig-studio-fitthis-12",
+    "app": "fitthis",
+    "name": "Fit This",
+    "platform": "iPhone + Apple Watch",
+    "status": "On the App Store",
+    "footer": "fitthis.grcsac.com",
+    "headline": "Rest timer on the Lock Screen. Phone down.",
+    "sub": "Between sets, the countdown runs as a Live Activity on the Lock Screen and in the Dynamic Island.",
+    "caption": "You should not have to hold your phone between sets.\n\nIn Fit This the rest timer runs as a Live Activity, so the countdown sits on your Lock Screen and in the Dynamic Island and you can set the phone down between sets. A Weekly Stars widget keeps your streak on the Home Screen too.\n\n$9.99 once, no subscription, no account.\n\nfitthis.grcsac.com (link in bio)\n\n#fitthis #gymapp #strengthtraining #iphone #grcsac"
   }
 ]
