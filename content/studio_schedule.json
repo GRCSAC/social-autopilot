@@ -609,6 +609,13 @@
    "time": "11:00",
    "scheduled_on": "2027-01-01",
    "via": "api"
+  },
+  {
+   "id": "ig-studio-findr-7",
+   "date": "2027-01-01",
+   "time": "19:00",
+   "scheduled_on": "2027-01-01",
+   "via": "api"
   }
  ]
 }
