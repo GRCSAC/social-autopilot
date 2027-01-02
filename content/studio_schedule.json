@@ -616,6 +616,13 @@
    "time": "19:00",
    "scheduled_on": "2027-01-01",
    "via": "api"
+  },
+  {
+   "id": "ig-studio-inthezone-8",
+   "date": "2027-01-02",
+   "time": "11:00",
+   "scheduled_on": "2027-01-02",
+   "via": "api"
   }
  ]
 }
